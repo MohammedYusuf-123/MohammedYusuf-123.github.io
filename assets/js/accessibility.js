@@ -56,7 +56,7 @@
       <label class="preferences-toggle"><input type="checkbox" id="reading-contrast"><span>Higher contrast</span></label>
       <label class="preferences-toggle"><input type="checkbox" id="reading-spacing"><span>Increased text spacing</span></label>
       <label class="preferences-toggle"><input type="checkbox" id="reading-motion"><span>Reduce motion</span></label>
-      <p class="preferences-note">Your device’s reduced-motion setting also disables animations. These settings apply to website text. Text inside slide images and PDF files is unchanged; open the original PDF for zoom and text selection, or use your browser’s zoom.</p>
+      <p class="preferences-note">Your device’s reduced-motion setting also disables animations. These settings apply to website text. Text inside slide images and PDF files is unchanged; use the readable text versions or your browser’s zoom for those materials.</p>
       <div class="preferences-actions"><button class="button button-light preferences-reset" type="button">Reset preferences</button><button class="button preferences-done" type="button">Done</button></div>
       <p class="preferences-status" role="status" aria-live="polite"></p>`;
     document.body.append(launcher, dialog);
